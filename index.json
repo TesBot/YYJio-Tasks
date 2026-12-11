@@ -10,10 +10,10 @@
       "author": "Tesbot",
       "version": "1.0.0",
       "date": "2026-12-11",
-      "description": "刻世命门票爬塔-自动领宝箱-庭院启动",
+      "description": "刻世命爬塔-门票-自动领宝箱-new",
       "file": "packages/tesbot.task-d1ed30-1.0.0.yyjio-task",
-      "size": 975415,
-      "sha256": "3bd0082d5b18a5543c76db6849ab2feae9804d0108f879e62369b18e4ae544f2",
+      "size": 975392,
+      "sha256": "16467f066b46706d761f2824911c5b6a701ac4fcd219df318adb3362b2fa062f",
       "steps": 11
     },
     {
