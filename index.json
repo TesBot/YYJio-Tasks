@@ -1,9 +1,21 @@
 {
   "format": "yyjio-tasks",
   "format_version": 1,
-  "updated": "2026-11-18",
-  "count": 2,
+  "updated": "2026-12-11",
+  "count": 3,
   "packages": [
+    {
+      "id": "tesbot.task-d1ed30",
+      "name": "刻世命爬塔-活动门票",
+      "author": "Tesbot",
+      "version": "1.0.0",
+      "date": "2026-12-11",
+      "description": "刻世命门票爬塔-自动领宝箱-庭院启动",
+      "file": "packages/tesbot.task-d1ed30-1.0.0.yyjio-task",
+      "size": 975415,
+      "sha256": "3bd0082d5b18a5543c76db6849ab2feae9804d0108f879e62369b18e4ae544f2",
+      "steps": 11
+    },
     {
       "id": "yyjio.daily-claim",
       "name": "每日领取（示例）",
