@@ -1,8 +1,8 @@
 {
   "format": "yyjio-tasks",
   "format_version": 1,
-  "updated": "2026-12-11",
-  "count": 3,
+  "updated": "2026-12-14",
+  "count": 4,
   "packages": [
     {
       "id": "tesbot.task-d1ed30",
@@ -15,6 +15,18 @@
       "size": 975392,
       "sha256": "16467f066b46706d761f2824911c5b6a701ac4fcd219df318adb3362b2fa062f",
       "steps": 11
+    },
+    {
+      "id": "tesbot.300",
+      "name": "刻世命爬梯300体",
+      "author": "Tesbot",
+      "version": "1.0.0",
+      "date": "2026-12-14",
+      "description": "",
+      "file": "packages/tesbot.300-1.0.0.yyjio-task",
+      "size": 559263,
+      "sha256": "39542bf9f78ae0e589b03b036e996c07991e50d9ecc66130f74e276edae21f99",
+      "steps": 5
     },
     {
       "id": "yyjio.daily-claim",
